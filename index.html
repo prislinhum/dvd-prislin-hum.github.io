@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DVD Prišlin-Hum</title>
+<style>
+:root{--red:#c9232b;--dark:#171c23;--muted:#66717d;--light:#f4f6f8;--line:#e4e8ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);line-height:1.55}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+.top{background:#11161c;color:#dce1e6;font-size:12px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between}
+header{position:sticky;top:0;background:#fff;z-index:5;box-shadow:0 2px 15px #0001}.nav{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.4px}.crest{height:46px;width:46px;border-radius:12px;background:var(--red);color:white;display:grid;place-items:center;font-size:25px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.4px;margin-top:2px}
+nav{display:flex;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:var(--red)}.menu{display:none;background:var(--dark);color:white;border:0;border-radius:8px;padding:10px 13px;font-size:19px}
+.hero{background:linear-gradient(100deg,#10151def,#10151d9c 55%,#10151d44),linear-gradient(135deg,#343e49,#15191f 60%,#7d2027);color:white;min-height:490px;display:flex;align-items:center}
+.hero-content{padding:75px 0;max-width:680px}.eyebrow,.kicker{color:#e34b53;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-2px;margin:16px 0}.hero p{font-size:18px;color:#e3e7eb;max-width:560px}
+.btn{display:inline-block;padding:13px 19px;border-radius:8px;font-size:14px;font-weight:800;margin:10px 8px 0 0}.primary{background:var(--red);color:white}.outline{border:1px solid #ffffff80;color:white}
+.strip{background:var(--red);color:white;padding:16px 0}.strip .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-weight:700;font-size:14px}
+section{padding:66px 0}.head{margin-bottom:26px}h2{font-size:clamp(28px,4vw,39px);line-height:1.12;margin:7px 0}p.lead{color:var(--muted);max-width:680px;margin:10px 0}
+.aboutgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.darkbox{min-height:260px;background:linear-gradient(145deg,#29333e,#11161c);border-radius:15px;color:white;padding:30px;display:flex;flex-direction:column;justify-content:end}.darkbox strong{font-size:29px;line-height:1.12}.darkbox span{color:#cbd2d9;margin-top:10px;font-size:13px}
+.activities{background:var(--light)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}.visual{height:145px;background:linear-gradient(135deg,#394550,#171c23);display:flex;align-items:end;padding:16px;color:#fff;font-size:12px;font-weight:800;letter-spacing:1px}.cardbody{padding:18px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.facebook{background:#171c23;color:white}.facebook .lead{color:#c3cbd3}.fbpanel{margin-top:24px;border:1px solid #ffffff25;background:#ffffff0b;border-radius:14px;padding:26px;display:flex;align-items:center;justify-content:space-between;gap:24px}.fbpanel strong{font-size:20px}.fbpanel p{color:#c3cbd3;margin:5px 0 0}.fbicon{width:48px;height:48px;border-radius:50%;background:#1877f2;display:grid;place-items:center;color:#fff;font-weight:900;font-size:29px;flex:none}.fbbutton{display:inline-block;background:#1877f2;color:#fff;border-radius:8px;padding:12px 17px;font-weight:800;white-space:nowrap}
+.docs{background:#f4f6f8}.docgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:25px}.doc{background:white;border:1px solid var(--line);border-radius:10px;padding:15px;display:flex;align-items:center;gap:13px}.pdf{width:42px;height:46px;border-radius:7px;background:var(--red);color:white;display:grid;place-items:center;font-weight:900;font-size:11px}.doc strong{display:block;font-size:15px}.doc small{color:var(--muted)}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.contactcard{border:1px solid var(--line);border-radius:12px;padding:22px}.contactcard h3{margin:0 0 8px}.contactcard p{color:var(--muted);margin:5px 0}
+footer{background:#0d1116;color:#cbd2d9;padding:27px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:white}
+@media(max-width:820px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;box-shadow:0 8px 14px #0002;flex-direction:column;gap:16px}.nav.open nav{display:flex}.menu{display:block}.aboutgrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.top .wrap{display:block}.cards,.docgrid,.contactgrid{grid-template-columns:1fr}.fbpanel{align-items:flex-start;flex-wrap:wrap}.strip .wrap{display:block}.strip span{display:block;margin:3px 0}.hero{min-height:430px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Dobrovoljno vatrogasno društvo Prišlin-Hum</span><span>Hum na Sutli · Hrvatska</span></div></div>
+<header><div class="wrap nav" id="nav">
+<a class="brand" href="#pocetna"><span class="crest">✚</span><span>DVD PRIŠLIN-HUM<small>OD 1952. GODINE</small></span></a>
+<nav><a href="#pocetna">Početna</a><a href="#onama">O nama</a><a href="#aktivnosti">Aktivnosti</a><a href="#galerija">Galerija</a><a href="#dokumenti">Dokumenti</a><a href="#kontakt">Kontakt</a></nav>
+<button class="menu" aria-label="Izbornik" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="pocetna"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Dobrovoljno vatrogasno društvo</div><h1>Uvijek spremni<br>pomoći.</h1>
+<p>Čuvamo ljude, imovinu i naš kraj. Dobrovoljno, odgovorno i zajedno – u službi zajednice.</p>
+<a class="btn primary" href="#aktivnosti">Naše aktivnosti</a><a class="btn outline" href="#onama">Upoznajte nas</a>
+</div></div></section>
+<div class="strip"><div class="wrap"><span>Spremni pomoći</span><span>Aktivni u zajednici</span><span>Zajedništvo i odgovornost</span></div></div>
+<section id="onama"><div class="wrap aboutgrid">
+<div><div class="kicker">O društvu</div><h2>Uvijek uz svoju zajednicu.</h2><p class="lead">DVD Prišlin-Hum djeluje na području svoje zajednice kroz vatrogasnu operativu, osposobljavanje članova, preventivne aktivnosti i rad s mladima.</p><p class="lead">Ovdje možete upoznati naše društvo, njegovu povijest i ljude koji svojim radom čuvaju naš kraj.</p></div>
+<div class="darkbox"><strong>Zajedništvo.<br>Odgovornost.<br>Spremnost.</strong><span>DVD PRIŠLIN-HUM · HUM NA SUTLI</span></div>
+</div></section>
+<section class="activities" id="aktivnosti"><div class="wrap"><div class="head"><div class="kicker">Iz života društva</div><h2>Aktivnosti i novosti</h2><p class="lead">Vježbe, intervencije, natjecanja i događanja iz našeg društva.</p></div>
+<div class="cards">
+<article class="card"><div class="visual">VATROGASNE VJEŽBE</div><div class="cardbody"><h3>Vježbe i osposobljavanje</h3><p>Održavanje spremnosti i usavršavanje naših članova.</p></div></article>
+<article class="card"><div class="visual">DOGAĐANJA</div><div class="cardbody"><h3>Događanja u društvu</h3><p>Susreti, manifestacije i aktivnosti u našoj zajednici.</p></div></article>
+<article class="card"><div class="visual">VATROGASNA MLADEŽ</div><div class="cardbody"><h3>Rad s mladima</h3><p>Znanje, prijateljstvo i budućnost vatrogastva.</p></div></article>
+</div></div></section>
+<section class="facebook" id="galerija"><div class="wrap"><div class="kicker">Fotografije i videozapisi</div><h2>Galerija na Facebooku</h2><p class="lead">Fotografije i videozapise objavljujemo na našoj Facebook stranici. Tako ih ne moraš posebno postavljati i održavati na web stranici.</p>
+<div class="fbpanel"><div style="display:flex;gap:15px;align-items:center"><span class="fbicon">f</span><div><strong>Pratite fotografije i novosti DVD-a</strong><p>Otvori našu Facebook stranicu i pogledaj galeriju.</p></div></div><a class="fbbutton" href="#" aria-label="Dodati poveznicu Facebook stranice">Otvori Facebook →</a></div>
+<p style="font-size:12px;color:#aeb7c1;margin-top:13px">Poveznicu na službenu Facebook stranicu potrebno je unijeti prije objave.</p>
+</div></section>
+<section class="docs" id="dokumenti"><div class="wrap"><div class="kicker">Javne objave</div><h2>Transparentnost i dokumenti</h2><p class="lead">Službeni akti, planovi i izvješća društva dostupni za pregled i preuzimanje.</p>
+<div class="docgrid">
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Statut i pravilnici</strong><small>Važeći akti društva</small></span></a>
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Financijski planovi</strong><small>Planovi po godinama</small></span></a>
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Financijska izvješća</strong><small>Godišnja izvješća i objave</small></span></a>
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Izvješća o radu</strong><small>Izvješća po godinama</small></span></a>
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Odluke i zapisnici</strong><small>Objavljivi akti tijela društva</small></span></a>
+<a class="doc" href="#"><span class="pdf">PDF</span><span><strong>Ostale javne objave</strong><small>Dokumentacija i obavijesti</small></span></a>
+</div><p style="font-size:12px;color:#66717d;margin-top:15px">Poveznice su ogledne; prije objave dodati odgovarajuće PDF dokumente i provjeriti obveze objavljivanja.</p>
+</div></section>
+<section id="kontakt"><div class="wrap"><div class="kicker">Javite nam se</div><h2>Kontakt</h2><p class="lead">Za informacije, suradnju i upite obratite nam se putem e-pošte.</p>
+<div class="contactgrid"><div class="contactcard"><h3>DVD Prišlin-Hum</h3><p>Mali Tabor 18/1</p><p>Hum na Sutli, Hrvatska</p></div><div class="contactcard"><h3>Elektronička pošta</h3><p><a href="mailto:prislin.hum@gmail.com"><strong>prislin.hum@gmail.com</strong></a></p><p>Veselimo se vašem javljanju.</p></div></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span><strong>DVD PRIŠLIN-HUM</strong><br>Od 1952. godine u službi zajednice.</span><span>© DVD Prišlin-Hum</span></div></footer>
+</body></html>
