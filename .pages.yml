@@ -1,0 +1,13 @@
+
+media:
+  - name: images
+    label: Fotografije
+    input: public
+    output: images
+
+content:
+  - name: homepage
+    label: Početna stranica
+    type: file
+    path: index.html
+
