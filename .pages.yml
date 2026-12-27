@@ -1,4 +1,3 @@
-
 media:
   - name: images
     label: Fotografije
@@ -9,5 +8,23 @@ content:
   - name: homepage
     label: Početna stranica
     type: file
-    path: index.html
-
+    path: data/homepage.json
+    fields:
+      - name: naslov
+        label: Naslov
+        type: string
+      - name: podnaslov
+        label: Podnaslov
+        type: string
+      - name: uvod
+        label: Uvodni tekst
+        type: text
+      - name: o_nama_naslov
+        label: Naslov o društvu
+        type: string
+      - name: o_nama_tekst
+        label: Tekst o društvu
+        type: text
+      - name: o_nama_dodatno
+        label: Dodatni tekst
+        type: text
